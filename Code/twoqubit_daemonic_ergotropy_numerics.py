@@ -1,7 +1,7 @@
-"""Numerical calculations for the two-qubit daemonic-ergotropy paper.
+"""Numerical calculations for the two-qubit daemonic-ergotropy manuscript.
 
 The script evaluates the analytic checks, finite-outcome POVM comparisons, and
-figures from the formulas stated in the paper.
+manuscript figures from the formulas stated in the paper.
 """
 
 from __future__ import annotations
@@ -14,22 +14,35 @@ import os
 import sys
 from dataclasses import asdict, dataclass
 
-import matplotlib.pyplot as plt
 import numpy as np
-from numba import njit, prange, set_num_threads
-from tqdm.auto import tqdm
 
-from figure_io import (
-    FIG4_FONT_RC,
-    FIGURE_DIRS,
-    OKABE_ITO,
-    RESULTS,
-    configure_plot_style,
-    ensure_output_dirs,
-    file_sha256,
-    refresh_output_manifest,
-    save_named_figure,
-)
+try:
+    from numba import njit, prange, set_num_threads
+    HAS_NUMBA = True
+except ImportError:
+    HAS_NUMBA = False
+
+    def njit(*args, **kwargs):
+        if len(args) == 1 and callable(args[0]) and not kwargs:
+            return args[0]
+
+        def decorator(func):
+            return func
+
+        return decorator
+
+    prange = range
+
+    def set_num_threads(_num_threads: int) -> None:
+        return None
+
+try:
+    from tqdm.auto import tqdm
+except ImportError:
+    def tqdm(iterable, *args, **kwargs):
+        return iterable
+
+from figure_io import RESULTS, ensure_output_dirs
 
 OUTCOME_WEIGHT_THRESHOLD = 1.0e-8
 
@@ -70,8 +83,8 @@ class NumericalSettings:
 
 
 def configure_runtime() -> None:
-    configure_plot_style()
-    set_num_threads(min(32, os.cpu_count() or 8))
+    if HAS_NUMBA:
+        set_num_threads(min(32, os.cpu_count() or 8))
 
 
 def ensure_dirs() -> None:
@@ -483,24 +496,6 @@ def run_werner(settings: NumericalSettings) -> np.ndarray:
         comments="",
     )
 
-    fig, (ax, axr) = plt.subplots(
-        2, 1, figsize=(3.45, 3.15), sharex=True,
-        gridspec_kw={"height_ratios": [3, 1], "hspace": 0.18},
-    )
-    ax.plot(data[:, 0], data[:, 2], color=OKABE_ITO["black"], linestyle="-", label=r"$|p|$")
-    ax.plot(data[:, 0], data[:, 1], color=OKABE_ITO["blue"], linestyle="none",
-            marker="o", markerfacecolor="none", label="numerical")
-    ax.set_ylabel(r"$\mathcal{L}_{\rm proj}^{\star}$")
-    ax.legend(frameon=False, loc="upper center", ncol=2, handlelength=2.2)
-    ax.text(0.02, 0.94, "(a)", transform=ax.transAxes, va="top", ha="left")
-    axr.axhline(0.0, color=OKABE_ITO["black"], linewidth=0.8)
-    axr.plot(data[:, 0], data[:, 3] * 1e16, color=OKABE_ITO["vermillion"],
-             linestyle="none", marker="s", markerfacecolor="none")
-    axr.set_xlabel(r"$p$")
-    axr.set_ylabel(r"res. ($10^{-16}$)")
-    axr.text(0.02, 0.88, "(b)", transform=axr.transAxes, va="top", ha="left")
-    save_named_figure(fig, "figure3.png")
-    plt.close(fig)
     return data
 
 
@@ -547,27 +542,6 @@ def run_aligned_diagonal() -> dict[str, np.ndarray | float]:
         is_physical_domain_diagram=False,
     )
 
-    fig, ax = plt.subplots(figsize=(3.45, 2.75))
-    ax.contourf(
-        t3_abs_grid, tperp_grid, region,
-        levels=[-0.5, 0.5, 1.5],
-        colors=["#E8E8E8", "#C8DCEC"],
-        alpha=1.0,
-    )
-    ax.plot(threshold_t3_abs_values, threshold_tperp_values, color=OKABE_ITO["black"], linestyle="--",
-            linewidth=1.2, label=r"$t_\perp^2=t_3^2-a^2$")
-    ax.plot([a_abs, a_abs], [0, 0.02], color=OKABE_ITO["black"], linewidth=0.8)
-    ax.text(0.17, 0.86, "equatorial\nmaximizer", transform=ax.transAxes,
-            ha="center", va="center")
-    ax.text(0.76, 0.17, "axial\nmaximizer", transform=ax.transAxes,
-            ha="center", va="center")
-    ax.set_xlabel(r"$|t_3|$")
-    ax.set_ylabel(r"$t_\perp$")
-    ax.set_xlim(0, 1.15)
-    ax.set_ylim(0, 1.15)
-    ax.legend(frameon=False, loc="upper right", handlelength=2.4)
-    save_named_figure(fig, "figure1.png")
-    plt.close(fig)
     return {
         "a_abs": a_abs,
         "t3_abs_grid": t3_abs_grid,
@@ -727,28 +701,6 @@ def run_random_mixed(settings: NumericalSettings) -> list[dict[str, float | int 
         writer.writeheader()
         writer.writerows(rows)
 
-    index = np.array([row["index"] for row in rows], dtype=int)
-    abs_delta = np.maximum(np.array([row["abs_delta_L"] for row in rows], dtype=float), 1e-18)
-    closure = np.maximum(np.array([row["partial4_closure_residual"] for row in rows], dtype=float), 1e-18)
-
-    with plt.rc_context(FIG4_FONT_RC):
-        fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(7.06, 2.795), sharex=False)
-        ax1.semilogy(index, abs_delta, color=OKABE_ITO["blue"], marker="o",
-                     markerfacecolor="none", linestyle="-", linewidth=1.0)
-        ax1.axhline(1e-15, color=OKABE_ITO["gray"], linestyle="--", linewidth=0.9)
-        ax1.set_xlabel("state index")
-        ax1.set_ylabel(r"$|\Delta\mathcal{L}|$")
-        ax1.text(0.02, 0.94, "(a)", transform=ax1.transAxes, va="top", ha="left")
-
-        ax2.semilogy(index, closure, color=OKABE_ITO["green"], marker="s",
-                     markerfacecolor="none", linestyle="-", linewidth=1.0)
-        ax2.axhline(1e-15, color=OKABE_ITO["gray"], linestyle="--", linewidth=0.9)
-        ax2.set_xlabel("state index")
-        ax2.set_ylabel(r"$\varepsilon_{\rm comp}$")
-        ax2.text(0.02, 0.94, "(b)", transform=ax2.transAxes, va="top", ha="left")
-        fig.subplots_adjust(wspace=0.56)
-        save_named_figure(fig, "figure4.png")
-        plt.close(fig)
     return rows
 
 
@@ -782,13 +734,10 @@ def write_summary(werner: np.ndarray, pure: np.ndarray, mixed_rows: list[dict[st
         "random_mixed_min_stiefel4_weight": float(min(row["stiefel4_min_weight"] for row in mixed_rows)),
         "random_mixed_min_partial4_weight": float(min(row["partial4_min_weight"] for row in mixed_rows)),
         "projective_reference_policy": "projective_only_not_updated_by_finite_search",
-        "figure4_source_csv_sha256": file_sha256(RESULTS / "random_mixed_state_povm_equality.csv"),
-        "figure4_png_sha256": file_sha256(FIGURE_DIRS[0] / "figure4.png"),
     }
     with open(RESULTS / "numerical_summary.json", "w", encoding="utf-8") as handle:
         json.dump(summary, handle, indent=2)
         handle.write("\n")
-    refresh_output_manifest()
     return summary
 
 

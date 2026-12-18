@@ -2,303 +2,804 @@ eta,state,gain_over_omega
 0,pure C=0.8,0
 0,Bell diagonal,0
 0,aligned mixed,0
+0,collinear,0
+0.005,pure C=0.8,6.66659259424e-06
+0.005,Bell diagonal,0.001375
+0.005,aligned mixed,1.51248856189e-06
+0.005,collinear,0
 0.01,pure C=0.8,2.66654815868e-05
 0.01,Bell diagonal,0.00275
 0.01,aligned mixed,6.04981699857e-06
+0.01,collinear,0
+0.015,pure C=0.8,5.99940011997e-05
+0.015,Bell diagonal,0.004125
+0.015,aligned mixed,1.36115736253e-05
+0.015,collinear,0
 0.02,pure C=0.8,0.000106647710443
 0.02,Bell diagonal,0.0055
 0.02,aligned mixed,2.41970725084e-05
+0.02,collinear,0
+0.025,pure C=0.8,0.000166620396073
+0.025,Bell diagonal,0.006875
+0.025,aligned mixed,3.78053537761e-05
+0.025,collinear,0
 0.03,pure C=0.8,0.000239904076723
 0.03,Bell diagonal,0.00825
 0.03,aligned mixed,5.44351840537e-05
+0.03,collinear,0
+0.035,pure C=0.8,0.000326489008213
+0.035,Bell diagonal,0.009625
+0.035,aligned mixed,7.40850570216e-05
+0.035,collinear,0
 0.04,pure C=0.8,0.000426363690006
 0.04,Bell diagonal,0.011
 0.04,aligned mixed,9.67531940972e-05
+0.04,collinear,0
+0.045,pure C=0.8,0.000539514872837
+0.045,Bell diagonal,0.012375
+0.045,aligned mixed,0.000122437545238
+0.045,collinear,0
 0.05,pure C=0.8,0.000665927567458
 0.05,Bell diagonal,0.01375
 0.05,aligned mixed,0.000151135789865
+0.05,collinear,0
+0.055,pure C=0.8,0.000805585054533
+0.055,Bell diagonal,0.015125
+0.055,aligned mixed,0.000182845337912
+0.055,collinear,0
 0.06,pure C=0.8,0.000958468895627
 0.06,Bell diagonal,0.0165
 0.06,aligned mixed,0.000217563330985
+0.06,collinear,0
+0.065,pure C=0.8,0.0011245589453
+0.065,Bell diagonal,0.017875
+0.065,aligned mixed,0.000255286643648
+0.065,collinear,0
 0.07,pure C=0.8,0.00130383336426
 0.07,Bell diagonal,0.01925
 0.07,aligned mixed,0.00029601188482
+0.07,collinear,0
+0.075,pure C=0.8,0.00149626863363
+0.075,Bell diagonal,0.020625
+0.075,aligned mixed,0.000339735399292
+0.075,collinear,0
 0.08,pure C=0.8,0.00170183957013
 0.08,Bell diagonal,0.022
 0.08,aligned mixed,0.000386453269353
+0.08,collinear,0
+0.085,pure C=0.8,0.00192051934243
+0.085,Bell diagonal,0.023375
+0.085,aligned mixed,0.00043616131653
+0.085,collinear,0
 0.09,pure C=0.8,0.00215227948834
 0.09,Bell diagonal,0.02475
 0.09,aligned mixed,0.000488855103439
+0.09,collinear,0
+0.095,pure C=0.8,0.00239708993309
+0.095,Bell diagonal,0.026125
+0.095,aligned mixed,0.000544529935745
+0.095,collinear,0
 0.1,pure C=0.8,0.00265491900843
 0.1,Bell diagonal,0.0275
 0.1,aligned mixed,0.000603180864225
+0.1,collinear,0
+0.105,pure C=0.8,0.00292573347274
+0.105,Bell diagonal,0.028875
+0.105,aligned mixed,0.000664802686937
+0.105,collinear,0
 0.11,pure C=0.8,0.00320949853196
 0.11,Bell diagonal,0.03025
 0.11,aligned mixed,0.000729389951493
+0.11,collinear,0
+0.115,pure C=0.8,0.00350617786134
+0.115,Bell diagonal,0.031625
+0.115,aligned mixed,0.000796936957429
+0.115,collinear,0
 0.12,pure C=0.8,0.00381573362813
 0.12,Bell diagonal,0.033
 0.12,aligned mixed,0.000867437758674
+0.12,collinear,0
+0.125,pure C=0.8,0.00413812651491
+0.125,Bell diagonal,0.034375
+0.125,aligned mixed,0.000940886166112
+0.125,collinear,0
 0.13,pure C=0.8,0.00447331574376
 0.13,Bell diagonal,0.03575
 0.13,aligned mixed,0.00101727575024
+0.13,collinear,0
+0.135,pure C=0.8,0.00482125910113
+0.135,Bell diagonal,0.037125
+0.135,aligned mixed,0.00109659984391
+0.135,collinear,0
 0.14,pure C=0.8,0.0051819129634
 0.14,Bell diagonal,0.0385
 0.14,aligned mixed,0.00117885154517
+0.14,collinear,0
+0.145,pure C=0.8,0.00555523232306
+0.145,Bell diagonal,0.039875
+0.145,aligned mixed,0.00126402372017
+0.145,collinear,0
 0.15,pure C=0.8,0.00594117081557
 0.15,Bell diagonal,0.04125
 0.15,aligned mixed,0.00135210900618
+0.15,collinear,0
+0.155,pure C=0.8,0.00633968074672
+0.155,Bell diagonal,0.042625
+0.155,aligned mixed,0.00144309981463
+0.155,collinear,0
 0.16,pure C=0.8,0.00675071312061
 0.16,Bell diagonal,0.044
 0.16,aligned mixed,0.0015369883343
+0.16,collinear,0
+0.165,pure C=0.8,0.00717421766808
+0.165,Bell diagonal,0.045375
+0.165,aligned mixed,0.00163376653455
+0.165,collinear,0
 0.17,pure C=0.8,0.00761014287569
 0.17,Bell diagonal,0.04675
 0.17,aligned mixed,0.00173342616859
+0.17,collinear,0
+0.175,pure C=0.8,0.00805843601499
+0.175,Bell diagonal,0.048125
+0.175,aligned mixed,0.00183595877685
+0.175,collinear,0
 0.18,pure C=0.8,0.00851904317238
 0.18,Bell diagonal,0.0495
 0.18,aligned mixed,0.00194135569042
+0.18,collinear,0
+0.185,pure C=0.8,0.00899190927919
+0.185,Bell diagonal,0.050875
+0.185,aligned mixed,0.00204960803452
+0.185,collinear,0
 0.19,pure C=0.8,0.00947697814216
 0.19,Bell diagonal,0.05225
 0.19,aligned mixed,0.00216070673209
+0.19,collinear,0
+0.195,pure C=0.8,0.00997419247415
+0.195,Bell diagonal,0.053625
+0.195,aligned mixed,0.00227464250732
+0.195,collinear,0
 0.2,pure C=0.8,0.0104834939252
 0.2,Bell diagonal,0.055
 0.2,aligned mixed,0.00239140588936
+0.2,collinear,0
+0.205,pure C=0.8,0.0110048231137
+0.205,Bell diagonal,0.056375
+0.205,aligned mixed,0.00251098721601
+0.205,collinear,0
 0.21,pure C=0.8,0.0115381196579
 0.21,Bell diagonal,0.05775
 0.21,aligned mixed,0.00263337663743
+0.21,collinear,0
+0.215,pure C=0.8,0.0120833222074
+0.215,Bell diagonal,0.059125
+0.215,aligned mixed,0.00275856411998
+0.215,collinear,0
 0.22,pure C=0.8,0.0126403684747
 0.22,Bell diagonal,0.0605
 0.22,aligned mixed,0.00288653945002
+0.22,collinear,0
+0.225,pure C=0.8,0.0132091952673
+0.225,Bell diagonal,0.061875
+0.225,aligned mixed,0.00301729223776
+0.225,collinear,0
 0.23,pure C=0.8,0.0137897385193
 0.23,Bell diagonal,0.06325
 0.23,aligned mixed,0.00315081192119
+0.23,collinear,0
+0.235,pure C=0.8,0.0143819333231
+0.235,Bell diagonal,0.064625
+0.235,aligned mixed,0.00328708776996
+0.235,collinear,0
 0.24,pure C=0.8,0.0149857139618
 0.24,Bell diagonal,0.066
 0.24,aligned mixed,0.00342610888939
+0.24,collinear,0
+0.245,pure C=0.8,0.0156010139401
+0.245,Bell diagonal,0.067375
+0.245,aligned mixed,0.00356786422438
+0.245,collinear,0
 0.25,pure C=0.8,0.0162277660168
 0.25,Bell diagonal,0.06875
 0.25,aligned mixed,0.00371234256346
+0.25,collinear,0
+0.255,pure C=0.8,0.0168659022363
+0.255,Bell diagonal,0.070125
+0.255,aligned mixed,0.00385953254276
+0.255,collinear,0
 0.26,pure C=0.8,0.0175153539595
 0.26,Bell diagonal,0.0715
 0.26,aligned mixed,0.00400942265007
+0.26,collinear,0
+0.265,pure C=0.8,0.0181760518958
+0.265,Bell diagonal,0.072875
+0.265,aligned mixed,0.00416200122886
+0.265,collinear,0
 0.27,pure C=0.8,0.0188479261341
 0.27,Bell diagonal,0.07425
 0.27,aligned mixed,0.00431725648233
+0.27,collinear,0
+0.275,pure C=0.8,0.0195309061734
+0.275,Bell diagonal,0.075625
+0.275,aligned mixed,0.00447517647748
+0.275,collinear,0
 0.28,pure C=0.8,0.020224920954
 0.28,Bell diagonal,0.077
 0.28,aligned mixed,0.00463574914913
+0.28,collinear,0
+0.285,pure C=0.8,0.0209298988876
+0.285,Bell diagonal,0.078375
+0.285,aligned mixed,0.00479896230402
+0.285,collinear,0
 0.29,pure C=0.8,0.0216457678876
 0.29,Bell diagonal,0.07975
 0.29,aligned mixed,0.00496480362483
+0.29,collinear,0
+0.295,pure C=0.8,0.022372455399
+0.295,Bell diagonal,0.081125
+0.295,aligned mixed,0.00513326067425
+0.295,collinear,0
 0.3,pure C=0.8,0.0231098884281
 0.3,Bell diagonal,0.0825
 0.3,aligned mixed,0.005304320899
+0.3,collinear,0
+0.305,pure C=0.8,0.0238579935713
+0.305,Bell diagonal,0.083875
+0.305,aligned mixed,0.00547797163389
+0.305,collinear,0
 0.31,pure C=0.8,0.0246166970444
 0.31,Bell diagonal,0.08525
 0.31,aligned mixed,0.00565420010582
+0.31,collinear,0
+0.315,pure C=0.8,0.0253859247109
+0.315,Bell diagonal,0.086625
+0.315,aligned mixed,0.00583299343777
+0.315,collinear,0
 0.32,pure C=0.8,0.0261656021103
 0.32,Bell diagonal,0.088
 0.32,aligned mixed,0.00601433865284
+0.32,collinear,0
+0.325,pure C=0.8,0.0269556544854
+0.325,Bell diagonal,0.089375
+0.325,aligned mixed,0.00619822267816
+0.325,collinear,0
 0.33,pure C=0.8,0.0277560068099
 0.33,Bell diagonal,0.09075
 0.33,aligned mixed,0.00638463234885
+0.33,collinear,0
+0.335,pure C=0.8,0.0285665838152
+0.335,Bell diagonal,0.092125
+0.335,aligned mixed,0.00657355441196
+0.335,collinear,0
 0.34,pure C=0.8,0.0293873100166
 0.34,Bell diagonal,0.0935
 0.34,aligned mixed,0.00676497553037
+0.34,collinear,0
+0.345,pure C=0.8,0.0302181097396
+0.345,Bell diagonal,0.094875
+0.345,aligned mixed,0.00695888228661
+0.345,collinear,0
 0.35,pure C=0.8,0.0310589071449
 0.35,Bell diagonal,0.09625
 0.35,aligned mixed,0.00715526118675
+0.35,collinear,0
+0.355,pure C=0.8,0.0319096262539
+0.355,Bell diagonal,0.097625
+0.355,aligned mixed,0.00735409866419
+0.355,collinear,0
 0.36,pure C=0.8,0.0327701909727
 0.36,Bell diagonal,0.099
 0.36,aligned mixed,0.00755538108342
+0.36,collinear,0
+0.365,pure C=0.8,0.0336405251165
+0.365,Bell diagonal,0.100375
+0.365,aligned mixed,0.00775909474378
+0.365,collinear,0
 0.37,pure C=0.8,0.0345205524329
 0.37,Bell diagonal,0.10175
 0.37,aligned mixed,0.00796522588315
+0.37,collinear,0
+0.375,pure C=0.8,0.035410196625
+0.375,Bell diagonal,0.103125
+0.375,aligned mixed,0.0081737606816
+0.375,collinear,0
 0.38,pure C=0.8,0.0363093813738
 0.38,Bell diagonal,0.1045
 0.38,aligned mixed,0.00838468526503
+0.38,collinear,0
+0.385,pure C=0.8,0.0372180303602
+0.385,Bell diagonal,0.105875
+0.385,aligned mixed,0.00859798570876
+0.385,collinear,0
 0.39,pure C=0.8,0.0381360672865
 0.39,Bell diagonal,0.10725
 0.39,aligned mixed,0.00881364804104
+0.39,collinear,0
+0.395,pure C=0.8,0.0390634158974
+0.395,Bell diagonal,0.108625
+0.395,aligned mixed,0.00903165824658
+0.395,collinear,0
 0.4,pure C=0.8,0.04
 0.4,Bell diagonal,0.11
 0.4,aligned mixed,0.00925200226998
+0.4,collinear,0
+0.405,pure C=0.8,0.0409457434842
+0.405,Bell diagonal,0.111375
+0.405,aligned mixed,0.00947466601913
+0.405,collinear,0
 0.41,pure C=0.8,0.0419005703417
 0.41,Bell diagonal,0.11275
 0.41,aligned mixed,0.00969963536858
+0.41,collinear,0
+0.415,pure C=0.8,0.042864404685
+0.415,Bell diagonal,0.114125
+0.415,aligned mixed,0.00992689616286
+0.415,collinear,0
 0.42,pure C=0.8,0.0438371707655
 0.42,Bell diagonal,0.1155
 0.42,aligned mixed,0.0101564342197
+0.42,collinear,0
+0.425,pure C=0.8,0.0448187929913
+0.425,Bell diagonal,0.116875
+0.425,aligned mixed,0.0103882353333
+0.425,collinear,0
 0.43,pure C=0.8,0.0458091959448
 0.43,Bell diagonal,0.11825
 0.43,aligned mixed,0.0106222852774
+0.43,collinear,0
+0.435,pure C=0.8,0.0468083043988
+0.435,Bell diagonal,0.119625
+0.435,aligned mixed,0.0108585698086
+0.435,collinear,0
 0.44,pure C=0.8,0.0478160433333
 0.44,Bell diagonal,0.121
 0.44,aligned mixed,0.011097074669
+0.44,collinear,0
+0.445,pure C=0.8,0.0488323379505
+0.445,Bell diagonal,0.122375
+0.445,aligned mixed,0.0113377855896
+0.445,collinear,0
 0.45,pure C=0.8,0.0498571136907
 0.45,Bell diagonal,0.12375
 0.45,aligned mixed,0.0125
+0.45,collinear,0
+0.455,pure C=0.8,0.0508902962466
+0.455,Bell diagonal,0.125125
+0.455,aligned mixed,0.01375
+0.455,collinear,0
 0.46,pure C=0.8,0.0519318115772
 0.46,Bell diagonal,0.1265
 0.46,aligned mixed,0.015
+0.46,collinear,0
+0.465,pure C=0.8,0.052981585922
+0.465,Bell diagonal,0.127875
+0.465,aligned mixed,0.01625
+0.465,collinear,0
 0.47,pure C=0.8,0.0540395458137
 0.47,Bell diagonal,0.12925
 0.47,aligned mixed,0.0175
+0.47,collinear,0
+0.475,pure C=0.8,0.0551056180913
+0.475,Bell diagonal,0.130625
+0.475,aligned mixed,0.01875
+0.475,collinear,0
 0.48,pure C=0.8,0.0561797299117
 0.48,Bell diagonal,0.132
 0.48,aligned mixed,0.02
+0.48,collinear,0
+0.485,pure C=0.8,0.0572618087621
+0.485,Bell diagonal,0.133375
+0.485,aligned mixed,0.02125
+0.485,collinear,0
 0.49,pure C=0.8,0.0583517824708
 0.49,Bell diagonal,0.13475
 0.49,aligned mixed,0.0225
+0.49,collinear,0
+0.495,pure C=0.8,0.059449579218
+0.495,Bell diagonal,0.136125
+0.495,aligned mixed,0.02375
+0.495,collinear,0
 0.5,pure C=0.8,0.0605551275464
 0.5,Bell diagonal,0.1375
 0.5,aligned mixed,0.025
+0.5,collinear,0
+0.505,pure C=0.8,0.0616683563709
+0.505,Bell diagonal,0.138875
+0.505,aligned mixed,0.02625
+0.505,collinear,0.0015
 0.51,pure C=0.8,0.0627891949879
 0.51,Bell diagonal,0.14025
 0.51,aligned mixed,0.0275
+0.51,collinear,0.003
+0.515,pure C=0.8,0.0639175730849
+0.515,Bell diagonal,0.141625
+0.515,aligned mixed,0.02875
+0.515,collinear,0.0045
 0.52,pure C=0.8,0.0650534207483
 0.52,Bell diagonal,0.143
 0.52,aligned mixed,0.03
+0.52,collinear,0.006
+0.525,pure C=0.8,0.066196668472
+0.525,Bell diagonal,0.144375
+0.525,aligned mixed,0.03125
+0.525,collinear,0.0075
 0.53,pure C=0.8,0.0673472471654
 0.53,Bell diagonal,0.14575
 0.53,aligned mixed,0.0325
+0.53,collinear,0.009
+0.535,pure C=0.8,0.0685050881603
+0.535,Bell diagonal,0.147125
+0.535,aligned mixed,0.03375
+0.535,collinear,0.0105
 0.54,pure C=0.8,0.069670123218
 0.54,Bell diagonal,0.1485
 0.54,aligned mixed,0.035
+0.54,collinear,0.012
+0.545,pure C=0.8,0.0708422845362
+0.545,Bell diagonal,0.149875
+0.545,aligned mixed,0.03625
+0.545,collinear,0.0135
 0.55,pure C=0.8,0.0720215047548
 0.55,Bell diagonal,0.15125
 0.55,aligned mixed,0.0375
+0.55,collinear,0.015
+0.555,pure C=0.8,0.073207716962
+0.555,Bell diagonal,0.152625
+0.555,aligned mixed,0.03875
+0.555,collinear,0.0165
 0.56,pure C=0.8,0.0744008546999
 0.56,Bell diagonal,0.154
 0.56,aligned mixed,0.04
+0.56,collinear,0.018
+0.565,pure C=0.8,0.0756008519692
+0.565,Bell diagonal,0.155375
+0.565,aligned mixed,0.04125
+0.565,collinear,0.0195
 0.57,pure C=0.8,0.0768076432346
 0.57,Bell diagonal,0.15675
 0.57,aligned mixed,0.0425
+0.57,collinear,0.021
+0.575,pure C=0.8,0.0780211634287
+0.575,Bell diagonal,0.158125
+0.575,aligned mixed,0.04375
+0.575,collinear,0.0225
 0.58,pure C=0.8,0.0792413479567
 0.58,Bell diagonal,0.1595
 0.58,aligned mixed,0.045
+0.58,collinear,0.024
+0.585,pure C=0.8,0.0804681326997
+0.585,Bell diagonal,0.160875
+0.585,aligned mixed,0.04625
+0.585,collinear,0.0255
 0.59,pure C=0.8,0.0817014540187
 0.59,Bell diagonal,0.16225
 0.59,aligned mixed,0.0475
+0.59,collinear,0.027
+0.595,pure C=0.8,0.0829412487576
+0.595,Bell diagonal,0.163625
+0.595,aligned mixed,0.04875
+0.595,collinear,0.0285
 0.6,pure C=0.8,0.084187454246
 0.6,Bell diagonal,0.165
 0.6,aligned mixed,0.05
+0.6,collinear,0.03
+0.605,pure C=0.8,0.0854400083022
+0.605,Bell diagonal,0.166375
+0.605,aligned mixed,0.05125
+0.605,collinear,0.0315
 0.61,pure C=0.8,0.0866988492354
 0.61,Bell diagonal,0.16775
 0.61,aligned mixed,0.0525
+0.61,collinear,0.033
+0.615,pure C=0.8,0.0879639158479
+0.615,Bell diagonal,0.169125
+0.615,aligned mixed,0.05375
+0.615,collinear,0.0345
 0.62,pure C=0.8,0.0892351474366
 0.62,Bell diagonal,0.1705
 0.62,aligned mixed,0.055
+0.62,collinear,0.036
+0.625,pure C=0.8,0.0905124837953
+0.625,Bell diagonal,0.171875
+0.625,aligned mixed,0.05625
+0.625,collinear,0.0375
 0.63,pure C=0.8,0.0917958652155
 0.63,Bell diagonal,0.17325
 0.63,aligned mixed,0.0575
+0.63,collinear,0.039
+0.635,pure C=0.8,0.0930852324878
+0.635,Bell diagonal,0.174625
+0.635,aligned mixed,0.05875
+0.635,collinear,0.0405
 0.64,pure C=0.8,0.0943805269026
 0.64,Bell diagonal,0.176
 0.64,aligned mixed,0.06
+0.64,collinear,0.042
+0.645,pure C=0.8,0.0956816902511
+0.645,Bell diagonal,0.177375
+0.645,aligned mixed,0.06125
+0.645,collinear,0.0435
 0.65,pure C=0.8,0.0969886648256
 0.65,Bell diagonal,0.17875
 0.65,aligned mixed,0.0625
+0.65,collinear,0.045
+0.655,pure C=0.8,0.0983013934196
+0.655,Bell diagonal,0.180125
+0.655,aligned mixed,0.06375
+0.655,collinear,0.0465
 0.66,pure C=0.8,0.0996198193283
 0.66,Bell diagonal,0.1815
 0.66,aligned mixed,0.065
+0.66,collinear,0.048
+0.665,pure C=0.8,0.100943886348
+0.665,Bell diagonal,0.182875
+0.665,aligned mixed,0.06625
+0.665,collinear,0.0495
 0.67,pure C=0.8,0.102273538777
 0.67,Bell diagonal,0.18425
 0.67,aligned mixed,0.0675
+0.67,collinear,0.051
+0.675,pure C=0.8,0.103608721412
+0.675,Bell diagonal,0.185625
+0.675,aligned mixed,0.06875
+0.675,collinear,0.0525
 0.68,pure C=0.8,0.104949379553
 0.68,Bell diagonal,0.187
 0.68,aligned mixed,0.07
+0.68,collinear,0.054
+0.685,pure C=0.8,0.106295458995
+0.685,Bell diagonal,0.188375
+0.685,aligned mixed,0.07125
+0.685,collinear,0.0555
 0.69,pure C=0.8,0.107646906035
 0.69,Bell diagonal,0.18975
 0.69,aligned mixed,0.0725
+0.69,collinear,0.057
+0.695,pure C=0.8,0.109003667465
+0.695,Bell diagonal,0.191125
+0.695,aligned mixed,0.07375
+0.695,collinear,0.0585
 0.7,pure C=0.8,0.110365690574
 0.7,Bell diagonal,0.1925
 0.7,aligned mixed,0.075
+0.7,collinear,0.06
+0.705,pure C=0.8,0.111732923143
+0.705,Bell diagonal,0.193875
+0.705,aligned mixed,0.07625
+0.705,collinear,0.0615
 0.71,pure C=0.8,0.113105313449
 0.71,Bell diagonal,0.19525
 0.71,aligned mixed,0.0775
+0.71,collinear,0.063
+0.715,pure C=0.8,0.114482810259
+0.715,Bell diagonal,0.196625
+0.715,aligned mixed,0.07875
+0.715,collinear,0.0645
 0.72,pure C=0.8,0.115865362828
 0.72,Bell diagonal,0.198
 0.72,aligned mixed,0.08
+0.72,collinear,0.066
+0.725,pure C=0.8,0.117252920901
+0.725,Bell diagonal,0.199375
+0.725,aligned mixed,0.08125
+0.725,collinear,0.0675
 0.73,pure C=0.8,0.118645434706
 0.73,Bell diagonal,0.20075
 0.73,aligned mixed,0.0825
+0.73,collinear,0.069
+0.735,pure C=0.8,0.120042854956
+0.735,Bell diagonal,0.202125
+0.735,aligned mixed,0.08375
+0.735,collinear,0.0705
 0.74,pure C=0.8,0.121445132846
 0.74,Bell diagonal,0.2035
 0.74,aligned mixed,0.085
+0.74,collinear,0.072
+0.745,pure C=0.8,0.122852220049
+0.745,Bell diagonal,0.204875
+0.745,aligned mixed,0.08625
+0.745,collinear,0.0735
 0.75,pure C=0.8,0.124264068712
 0.75,Bell diagonal,0.20625
 0.75,aligned mixed,0.0875
+0.75,collinear,0.075
+0.755,pure C=0.8,0.12568063146
+0.755,Bell diagonal,0.207625
+0.755,aligned mixed,0.08875
+0.755,collinear,0.0765
 0.76,pure C=0.8,0.127101861387
 0.76,Bell diagonal,0.209
 0.76,aligned mixed,0.09
+0.76,collinear,0.078
+0.765,pure C=0.8,0.128527712056
+0.765,Bell diagonal,0.210375
+0.765,aligned mixed,0.09125
+0.765,collinear,0.0795
 0.77,pure C=0.8,0.129958137497
 0.77,Bell diagonal,0.21175
 0.77,aligned mixed,0.0925
+0.77,collinear,0.081
+0.775,pure C=0.8,0.131393092202
+0.775,Bell diagonal,0.213125
+0.775,aligned mixed,0.09375
+0.775,collinear,0.0825
 0.78,pure C=0.8,0.132832531125
 0.78,Bell diagonal,0.2145
 0.78,aligned mixed,0.095
+0.78,collinear,0.084
+0.785,pure C=0.8,0.134276409675
+0.785,Bell diagonal,0.215875
+0.785,aligned mixed,0.09625
+0.785,collinear,0.0855
 0.79,pure C=0.8,0.135724683717
 0.79,Bell diagonal,0.21725
 0.79,aligned mixed,0.0975
+0.79,collinear,0.087
+0.795,pure C=0.8,0.137177309567
+0.795,Bell diagonal,0.218625
+0.795,aligned mixed,0.09875
+0.795,collinear,0.0885
 0.8,pure C=0.8,0.138634243989
 0.8,Bell diagonal,0.22
 0.8,aligned mixed,0.1
+0.8,collinear,0.09
+0.805,pure C=0.8,0.140095444194
+0.805,Bell diagonal,0.221375
+0.805,aligned mixed,0.10125
+0.805,collinear,0.0915
 0.81,pure C=0.8,0.141560867831
 0.81,Bell diagonal,0.22275
 0.81,aligned mixed,0.1025
+0.81,collinear,0.093
+0.815,pure C=0.8,0.143030472993
+0.815,Bell diagonal,0.224125
+0.815,aligned mixed,0.10375
+0.815,collinear,0.0945
 0.82,pure C=0.8,0.144504218203
 0.82,Bell diagonal,0.2255
 0.82,aligned mixed,0.105
+0.82,collinear,0.096
+0.825,pure C=0.8,0.14598206242
+0.825,Bell diagonal,0.226875
+0.825,aligned mixed,0.10625
+0.825,collinear,0.0975
 0.83,pure C=0.8,0.14746396503
 0.83,Bell diagonal,0.22825
 0.83,aligned mixed,0.1075
+0.83,collinear,0.099
+0.835,pure C=0.8,0.148949885845
+0.835,Bell diagonal,0.229625
+0.835,aligned mixed,0.10875
+0.835,collinear,0.1005
 0.84,pure C=0.8,0.150439785099
 0.84,Bell diagonal,0.231
 0.84,aligned mixed,0.11
+0.84,collinear,0.102
+0.845,pure C=0.8,0.151933623445
+0.845,Bell diagonal,0.232375
+0.845,aligned mixed,0.11125
+0.845,collinear,0.1035
 0.85,pure C=0.8,0.15343136195
 0.85,Bell diagonal,0.23375
 0.85,aligned mixed,0.1125
+0.85,collinear,0.105
+0.855,pure C=0.8,0.154932962094
+0.855,Bell diagonal,0.235125
+0.855,aligned mixed,0.11375
+0.855,collinear,0.1065
 0.86,pure C=0.8,0.156438385765
 0.86,Bell diagonal,0.2365
 0.86,aligned mixed,0.115
+0.86,collinear,0.108
+0.865,pure C=0.8,0.157947595255
+0.865,Bell diagonal,0.237875
+0.865,aligned mixed,0.11625
+0.865,collinear,0.1095
 0.87,pure C=0.8,0.159460553258
 0.87,Bell diagonal,0.23925
 0.87,aligned mixed,0.1175
+0.87,collinear,0.111
+0.875,pure C=0.8,0.160977222865
+0.875,Bell diagonal,0.240625
+0.875,aligned mixed,0.11875
+0.875,collinear,0.1125
 0.88,pure C=0.8,0.162497567561
 0.88,Bell diagonal,0.242
 0.88,aligned mixed,0.12
+0.88,collinear,0.114
+0.885,pure C=0.8,0.164021551224
+0.885,Bell diagonal,0.243375
+0.885,aligned mixed,0.12125
+0.885,collinear,0.1155
 0.89,pure C=0.8,0.165549138115
 0.89,Bell diagonal,0.24475
 0.89,aligned mixed,0.1225
+0.89,collinear,0.117
+0.895,pure C=0.8,0.167080292883
+0.895,Bell diagonal,0.246125
+0.895,aligned mixed,0.12375
+0.895,collinear,0.1185
 0.9,pure C=0.8,0.168614980554
 0.9,Bell diagonal,0.2475
 0.9,aligned mixed,0.125
+0.9,collinear,0.12
+0.905,pure C=0.8,0.170153166532
+0.905,Bell diagonal,0.248875
+0.905,aligned mixed,0.12625
+0.905,collinear,0.1215
 0.91,pure C=0.8,0.171694816592
 0.91,Bell diagonal,0.25025
 0.91,aligned mixed,0.1275
+0.91,collinear,0.123
+0.915,pure C=0.8,0.173239896881
+0.915,Bell diagonal,0.251625
+0.915,aligned mixed,0.12875
+0.915,collinear,0.1245
 0.92,pure C=0.8,0.17478837391
 0.92,Bell diagonal,0.253
 0.92,aligned mixed,0.13
+0.92,collinear,0.126
+0.925,pure C=0.8,0.176340214553
+0.925,Bell diagonal,0.254375
+0.925,aligned mixed,0.13125
+0.925,collinear,0.1275
 0.93,pure C=0.8,0.177895386042
 0.93,Bell diagonal,0.25575
 0.93,aligned mixed,0.1325
+0.93,collinear,0.129
+0.935,pure C=0.8,0.179453855965
+0.935,Bell diagonal,0.257125
+0.935,aligned mixed,0.13375
+0.935,collinear,0.1305
 0.94,pure C=0.8,0.181015592263
 0.94,Bell diagonal,0.2585
 0.94,aligned mixed,0.135
+0.94,collinear,0.132
+0.945,pure C=0.8,0.182580563222
+0.945,Bell diagonal,0.259875
+0.945,aligned mixed,0.13625
+0.945,collinear,0.1335
 0.95,pure C=0.8,0.184148737476
 0.95,Bell diagonal,0.26125
 0.95,aligned mixed,0.1375
+0.95,collinear,0.135
+0.955,pure C=0.8,0.185720083999
+0.955,Bell diagonal,0.262625
+0.955,aligned mixed,0.13875
+0.955,collinear,0.1365
 0.96,pure C=0.8,0.187294572102
 0.96,Bell diagonal,0.264
 0.96,aligned mixed,0.14
+0.96,collinear,0.138
+0.965,pure C=0.8,0.188872171431
+0.965,Bell diagonal,0.265375
+0.965,aligned mixed,0.14125
+0.965,collinear,0.1395
 0.97,pure C=0.8,0.190452851964
 0.97,Bell diagonal,0.26675
 0.97,aligned mixed,0.1425
+0.97,collinear,0.141
+0.975,pure C=0.8,0.192036584006
+0.975,Bell diagonal,0.268125
+0.975,aligned mixed,0.14375
+0.975,collinear,0.1425
 0.98,pure C=0.8,0.193623338184
 0.98,Bell diagonal,0.2695
 0.98,aligned mixed,0.145
+0.98,collinear,0.144
+0.985,pure C=0.8,0.195213085449
+0.985,Bell diagonal,0.270875
+0.985,aligned mixed,0.14625
+0.985,collinear,0.1455
 0.99,pure C=0.8,0.196805797068
 0.99,Bell diagonal,0.27225
 0.99,aligned mixed,0.1475
+0.99,collinear,0.147
+0.995,pure C=0.8,0.198401444621
+0.995,Bell diagonal,0.273625
+0.995,aligned mixed,0.14875
+0.995,collinear,0.1485
 1,pure C=0.8,0.2
 1,Bell diagonal,0.275
 1,aligned mixed,0.15
+1,collinear,0.15

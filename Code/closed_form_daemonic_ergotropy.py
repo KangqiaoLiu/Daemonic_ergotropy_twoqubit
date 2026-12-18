@@ -1,6 +1,6 @@
 """Closed-form routines for two-qubit daemonic ergotropy.
 
-The conventions match the paper.  A two-qubit state is represented by
+The conventions match the manuscript.  A two-qubit state is represented by
 Bloch data (a,b,T), where a is the battery Bloch vector and T is the 3 x 3
 correlation tensor.  The optimized average conditional battery Bloch length is
 

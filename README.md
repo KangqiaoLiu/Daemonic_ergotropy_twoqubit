@@ -1,35 +1,28 @@
 # Two-Qubit Daemonic Ergotropy
 
-Reproducibility package for analytical and numerical calculations of two-qubit daemonic ergotropy.
+This repository contains the Python scripts, generated figures, and numerical
+verification outputs accompanying the manuscript *"Projective sufficiency and
+exact spectral optimum for two-qubit daemonic ergotropy"*.
 
-The repository is organized so that the closed-form calculations, numerical validation, generated data, and plotting steps can be inspected separately. It is intended as a compact research artifact rather than a general-purpose software package.
+## Layout
 
-<p align="center">
-  <img src="Figures/figure1.png" alt="Representative result from the two-qubit daemonic ergotropy calculations" width="760">
-</p>
-
-## What is reproduced
-
-- closed-form concurrence and visibility calculations for the analytic families studied in the project;
-- numerical validation on analytic families, random pure states, and random Hilbert-Schmidt mixed states;
-- deterministic figure generation from the stored numerical outputs;
-- machine-readable CSV, NPZ, and JSON result files used by the plotting scripts.
-
-## Repository layout
-
-| Path | Purpose |
-|---|---|
-| `Code/closed_form_daemonic_ergotropy.py` | Closed-form functions for concurrence and visibility calculations |
-| `Code/twoqubit_daemonic_ergotropy_numerics.py` | Numerical validation for analytic families and random states |
-| `Code/plot_closed_form_figure.py` | Regenerates the closed-form figure and associated CSV outputs |
-| `Code/plot_figures.py` | Regenerates the remaining figures from stored results |
-| `Code/figure_io.py` | Shared paths, plotting conventions, and deterministic output helpers |
-| `Results/` | Generated CSV, NPZ, and JSON outputs |
-| `Figures/` | Generated publication figures |
+- `Code/plot_aqt_figures.py`: self-contained script that generates all three
+  manuscript figures (`figure1.png`–`figure3.png`), the Table of Contents
+  graphic (`toc_graphic.png`), and the closed-form gain CSV files.
+- `Code/closed_form_daemonic_ergotropy.py`: closed-form spectral optimum,
+  optimal projective axis, finite-visibility gain, and random-axis validation.
+- `Code/twoqubit_daemonic_ergotropy_numerics.py`: independent numerical
+  verification across Werner states, Haar-random pure states, and
+  Hilbert-Schmidt random mixed states (multi-start projective optimization and
+  four-outcome POVM searches). Runs with optional `numba`/`tqdm` acceleration
+  and falls back cleanly to pure NumPy.
+- `Code/figure_io.py`: shared output paths and publication plotting style.
+- `Code/requirements.txt`: Python package dependencies.
+- `Figures/`: generated PNG figures (`figure1.png`, `figure2.png`,
+  `figure3.png`, `toc_graphic.png`).
+- `Results/`: generated CSV, NPZ, and JSON outputs.
 
 ## Environment
-
-The Python dependencies are pinned in `Code/requirements.txt`.
 
 ```bash
 python3 -m venv .venv
@@ -37,30 +30,22 @@ python3 -m venv .venv
 python -m pip install -r Code/requirements.txt
 ```
 
-## Reproduce the calculations
+## Reproduction
 
-Regenerate the closed-form figure and visibility data:
-
-```bash
-python Code/plot_closed_form_figure.py
-```
-
-Regenerate the remaining figure files from the stored numerical outputs:
+Generate all figures, the ToC graphic, and closed-form CSV outputs:
 
 ```bash
-python Code/plot_figures.py
+python3 Code/plot_aqt_figures.py
 ```
 
-Run the full numerical validation:
+Run the closed-form random-axis consistency check:
 
 ```bash
-python Code/twoqubit_daemonic_ergotropy_numerics.py
+python3 Code/closed_form_daemonic_ergotropy.py
 ```
 
-The plotting scripts write publication figures to `Figures/`. The numerical scripts keep the intermediate outputs in `Results/` so that the analysis can be inspected without rerunning every calculation.
+Run the full numerical verification suite:
 
-## Research context
-
-This repository is part of my work on quantum information thermodynamics and resource extraction from correlated quantum systems.
-
-For the broader research context, publications, and current work, see [kangqiaoliu.github.io](https://kangqiaoliu.github.io/).
+```bash
+python3 Code/twoqubit_daemonic_ergotropy_numerics.py
+```
